@@ -1,3 +1,23 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,28&height=240&section=header&text=OpenClawd%20Robotics&fontSize=74&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Solana-native%20identity%20%C2%B7%20x402%20payments%20%C2%B7%20attested%20robot%20commands&descAlignY=58&descAlign=50" alt="OpenClawd Robotics banner" />
+
+<p>
+  <a href="./LICENSE.md"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT"></a>
+  <a href="./one-page-site/index.html"><img src="https://img.shields.io/badge/Static_Site-open-14F195?style=for-the-badge&logo=solana&logoColor=111111" alt="Static site"></a>
+  <a href="./presentation/pitch-deck.html"><img src="https://img.shields.io/badge/Pitch_Deck-HTML-9945FF?style=for-the-badge" alt="Pitch deck"></a>
+  <a href="./demos/robot-command-demo.mjs"><img src="https://img.shields.io/badge/Demo-offline-FFB14A?style=for-the-badge&logo=node.js&logoColor=111111" alt="Offline demo"></a>
+  <a href="./SECURITY.md"><img src="https://img.shields.io/badge/Secrets-none-0F172A?style=for-the-badge" alt="No secrets"></a>
+</p>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1100&color=14F195&center=true&vCenter=true&width=900&lines=node+hackathon%2Fdemos%2Frobot-command-demo.mjs;robot+wallet+%E2%86%92+policy+gate+%E2%86%92+x402+payment+%E2%86%92+SAS+receipt;OBSERVE+%E2%86%92+ORIENT+%E2%86%92+DECIDE+%E2%86%92+ACT+%E2%86%92+LEARN;public+MIT+submission+%C2%B7+no+private+keys+required" alt="Typing animation" /></a>
+
+<sub>Solana Robotics Hackathon · OpenClawd · `8cHzQHUS2s2h8TzCmfqPKYiM4dSt4roa3n7MyRLApump`</sub>
+
+</div>
+
+---
+
 # OpenClawd x Solana Robotics Hackathon
 
 Submission package for **OpenClawd Robotics Command Layer**: a Solana-native AI agent stack for robotic fleets, field devices, and autonomous services that need verifiable identity, paid tool access, telemetry memory, and permission-gated actions.
@@ -57,4 +77,3 @@ OpenClawd turns robots and field agents into accountable Solana actors:
 5. Commands, credentials, capabilities, and revenue events can be attested or settled on Solana.
 
 For the hackathon, the packaged demo shows a warehouse inspection robot that detects a hazard, checks its policy, requests a paid specialist plugin, and emits a verifiable command receipt.
-
